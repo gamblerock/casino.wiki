@@ -5,7 +5,7 @@ For new gRock team members: Before you begin reviewing any gambling sites be sur
 
 ## GambleRock Guidelines
 
-[online-casinos.s3-website.us-east-2.amazonaws.com](https://online-casinos.s3-website.us-east-2.amazonaws.com)
+[online-casinos.s3-website.us-east-2.amazonaws.com](http://online-casinos.s3-website.us-east-2.amazonaws.com)
 
 For gRock developers: Now that beta is completed at gamblerock.com is live our next stage of development will be the additional of free social casino games. Developing a lively community of gamblers is our objective and creating free, fun & social gambling games is critical to our community's success. We'll be developing a full suite of casino games including slot machines, table games, video poker, video slots and Texas holdem poker.
 
