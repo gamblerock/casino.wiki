@@ -1,7 +1,9 @@
 # GambleRock Casino
 Welcome to the [GambleRock casino](https://www.gamblerock.com/online-casinos/) wiki! Here you can work with the GambleRock online casino development team, share your ideas and help us improve the user experience on gamblerock.com. 
 
-For new gRock team members: Before you begin reviewing any gambling sites be sure to carefully read and follow the GambleRock Guidelines on reviewing online casinos and publishing verifiable gambling news. You can find the GambleRock guidelines here:
+For new gRock team members: Before you begin reviewing any gambling sites be sure to carefully read and follow the GambleRock Guidelines on reviewing online casinos and publishing verifiable gambling news. Once a website has been approved and reviewed, eligible licensed online casino sites are added to: [https://gamblerock.com/online-casinos](https://gamblerock.com/online-casinos)
+
+You can find the GambleRock guidelines here:
 
 ## GambleRock Guidelines
 
